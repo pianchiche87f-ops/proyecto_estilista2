@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilista Profesional - Salón de Belleza</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-scissors"></i> Estilo & Belleza</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal"
+                            data-bs-target="#adminModal"><i class="bi bi-gear"></i> Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold mb-4">Transforma tu Estilo</h1>
+            <p class="lead mb-4">Expertos en cortes, color y tratamientos de belleza</p>
+            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#citaModal">
+                <i class="bi bi-calendar-check"></i> Reservar Cita
+            </button>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestros Servicios</h2>
+            <div class="row g-4" id="serviciosContainer">
+                <!-- Generado por JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Galería de Trabajos</h2>
+            <div class="row g-3" id="gallery"></div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Lo Que Dicen Nuestros Clientes</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Excelente servicio, el mejor corte que he tenido. Totalmente
+                                recomendado!"</p>
+                            <p class="testimonial-author">- María González</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Profesionales increíbles, me encantó mi nuevo color de
+                                cabello."</p>
+                            <p class="testimonial-author">- Ana Rodríguez</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">"Ambiente agradable y resultados espectaculares. Volveré sin
+                                duda."</p>
+                            <p class="testimonial-author">- Carlos Martínez</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Contáctanos</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h4><i class="bi bi-geo-alt"></i> Ubicación</h4>
+                    <p>Calle Principal #123<br>Ciudad, País</p>
+                    <h4 class="mt-4"><i class="bi bi-clock"></i> Horario</h4>
+                    <p>Lunes - Viernes: 9:00 AM - 7:00 PM<br>Sábado: 9:00 AM - 6:00 PM<br>Domingo: Cerrado</p>
+                    <h4 class="mt-4"><i class="bi bi-telephone"></i> Teléfono</h4>
+                    <p>+1 (555) 123-4567</p>
+                    <h4 class="mt-4"><i class="bi bi-whatsapp"></i> WhatsApp</h4>
+                    <a href="#" id="whatsappContactLink" class="btn btn-success mt-2" target="_blank">
+                        <i class="bi bi-whatsapp"></i> Escribir por WhatsApp
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center py-4">
+        <p>&copy; 2024 Estilo & Belleza. Todos los derechos reservados.</p>
+        <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#" id="footerWhatsapp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <!-- Modal Reservar Cita -->
+    <div class="modal fade" id="citaModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-calendar-check"></i> Reservar Cita</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="appointmentForm">
+                        <div class="mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" name="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Servicio</label>
+                            <select class="form-select" name="service" id="serviceSelect" required>
+                                <option value="">Seleccionar...</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Fecha</label>
+                            <input type="date" class="form-control" name="date" id="appointmentDate" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Hora</label>
+                            <select class="form-select" name="time" id="timeSelect" required>
+                                <option value="">Seleccione una fecha primero</option>
+                            </select>
+                            <div id="timeWarning" class="alert alert-warning mt-2 d-none">
+                                <i class="bi bi-exclamation-triangle"></i> <strong>Horario ocupado.</strong> Por favor
+                                elige otra hora disponible.
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">
+                            <i class="bi bi-whatsapp"></i> Confirmar Cita por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Admin -->
+    <div class="modal fade" id="adminModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title"><i class="bi bi-gear"></i> Panel de Administración</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs" id="adminTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="services-tab" data-bs-toggle="tab"
+                                data-bs-target="#services" type="button">
+                                <i class="bi bi-scissors"></i> Servicios
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="clients-tab" data-bs-toggle="tab" data-bs-target="#clients"
+                                type="button">
+                                <i class="bi bi-people"></i> Citas
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="config-tab" data-bs-toggle="tab" data-bs-target="#config"
+                                type="button">
+                                <i class="bi bi-whatsapp"></i> Configuración
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content pt-3" id="adminTabContent">
+
+                        <!-- TAB SERVICIOS -->
+                        <div class="tab-pane fade show active" id="services" role="tabpanel">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h6 class="mb-0">Gestión de Servicios</h6>
+                                <button class="btn btn-primary btn-sm" onclick="openAddServiceModal()">
+                                    <i class="bi bi-plus-circle"></i> Agregar Servicio
+                                </button>
+                            </div>
+                            <div id="adminServicesList"></div>
+                        </div>
+
+                        <!-- TAB CITAS -->
+                        <div class="tab-pane fade" id="clients" role="tabpanel">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h6 class="mb-0">Citas Registradas</h6>
+                                <button class="btn btn-success btn-sm" onclick="downloadExcel()">
+                                    <i class="bi bi-file-earmark-excel"></i> Descargar Excel
+                                </button>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-striped table-sm">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Nombre</th>
+                                            <th>Teléfono</th>
+                                            <th>Servicio</th>
+                                            <th>Fecha</th>
+                                            <th>Hora</th>
+                                            <th>WhatsApp</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="appointmentsTableBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- TAB CONFIGURACIÓN -->
+                        <div class="tab-pane fade" id="config" role="tabpanel">
+                            <h6>Número de WhatsApp del Salón</h6>
+                            <p class="text-muted small">Ingresa el número con código de país, sin espacios ni símbolos.
+                                Ej: 5215512345678</p>
+                            <div class="input-group mb-3">
+                                <span class="input-group-text"><i class="bi bi-whatsapp"></i></span>
+                                <input type="text" class="form-control" id="salonWhatsapp" placeholder="5215512345678">
+                                <button class="btn btn-success" onclick="saveWhatsappNumber()">Guardar</button>
+                            </div>
+                            <div id="whatsappSaveMsg" class="d-none alert alert-success">Número guardado correctamente.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Agregar/Editar Servicio -->
+    <div class="modal fade" id="serviceEditModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="serviceEditTitle">Agregar Servicio</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="editServiceIndex" value="-1">
+                    <div class="mb-3">
+                        <label class="form-label">Nombre del Servicio</label>
+                        <input type="text" class="form-control" id="editServiceName" placeholder="Ej: Corte de Cabello"
+                            required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Descripción</label>
+                        <input type="text" class="form-control" id="editServiceDesc" placeholder="Descripción breve">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Precio</label>
+                        <input type="text" class="form-control" id="editServicePrice" placeholder="Ej: Desde $25">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Imagen del Servicio</label>
+                        <ul class="nav nav-tabs mb-2" id="imgInputTabs">
+                            <li class="nav-item">
+                                <button class="nav-link active" type="button"
+                                    onclick="switchImgTab('url', this)">URL</button>
+                            </li>
+                            <li class="nav-item">
+                                <button class="nav-link" type="button" onclick="switchImgTab('file', this)">Subir
+                                    archivo</button>
+                            </li>
+                        </ul>
+                        <div id="imgTabUrl">
+                            <input type="url" class="form-control" id="editServiceImgUrl" placeholder="https://...">
+                        </div>
+                        <div id="imgTabFile" class="d-none">
+                            <input type="file" class="form-control" id="editServiceImgFile"
+                                accept="image/png, image/jpeg, image/jpg">
+                        </div>
+                        <div class="mt-2">
+                            <img id="editServiceImgPreview" src="" alt="Vista previa" class="img-thumbnail d-none"
+                                style="max-height:120px;">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" onclick="saveService()">Guardar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
